@@ -13,7 +13,7 @@ export default function Home() {
         <img
           src="/heroimage.avif"
           alt="Workspace"
-          className="w-full object-cover"
+          className="w-full h-full object-cover"
         />
       </section>
 
